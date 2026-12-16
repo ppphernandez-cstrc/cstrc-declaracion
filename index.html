@@ -311,7 +311,8 @@
             if (!correo) return;
             var asunto = 'Suscripción a los estudios CSTRC';
             var cuerpo = 'Correo del suscriptor: ' + correo + '%0D%0A%0D%0AQuiere recibir las publicaciones de la CSTRC.';
-            window.location.href = 'mailto:' + CORREO_CSTRC + '?subject=' + encodeURIComponent(asunto) + '&body=' + cuerpo;
+            var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLS_PEGUE_AQUI_SU_ENLACE/viewform';
+window.open(FORM_URL, '_blank');
             if (typeof gtag === 'function') {
                 gtag('event', 'suscripcion_modal', { 'event_category': 'comunidad', 'event_label': 'correo_recibido' });
             }
