@@ -7,6 +7,30 @@
     <meta name="author" content="Lic. Pedro Pablo Hernández Fonseca">
     <meta name="keywords" content="continuismo moderado, reformado, dones espirituales, Confesión Belga, Catecismo de Heidelberg, Efesios, 1 Corintios 13, CSTRC">
     <title>Declaración sobre el Continuismo Moderado Reformado (v2.0) | CSTRC</title>
+        <!-- Google Analytics 4 - CSTRC -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTKW0HKRC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-ZTKW0HKRC');
+    </script>
+    <!-- Evento de descarga de documentos (PDF y Word) -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        var botones = document.querySelectorAll('a[download]');
+        botones.forEach(function(boton) {
+          boton.addEventListener('click', function() {
+            var nombre = this.getAttribute('href').split('/').pop();
+            gtag('event', 'descarga_documento', {
+              'event_category': 'documento',
+              'event_label': nombre,
+              'value': 1
+            });
+          });
+        });
+      });
+    </script>
     <style>
         :root {
             --color-primary: #1a365d;
