@@ -35,14 +35,9 @@
 
     <style>
         :root {
-            --color-primary: #1a365d;
-            --color-accent: #9b2c2c;
-            --color-gold: #b7791f;
-            --color-text: #2d3748;
-            --color-muted: #718096;
-            --color-bg: #f7fafc;
-            --color-white: #ffffff;
-            --color-border: #e2e8f0;
+            --color-primary: #1a365d; --color-accent: #9b2c2c; --color-gold: #b7791f;
+            --color-text: #2d3748; --color-muted: #718096; --color-bg: #f7fafc;
+            --color-white: #ffffff; --color-border: #e2e8f0;
             --font-heading: 'Georgia', 'Times New Roman', serif;
             --font-body: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
         }
@@ -136,6 +131,7 @@
                 <li><a href="#doctrina">Doctrina</a></li>
                 <li><a href="#trazabilidad">Trazabilidad</a></li>
                 <li><a href="#descarga">Descarga</a></li>
+                <li><a href="#contacto">Contacto</a></li>
             </ul>
         </div>
     </nav>
@@ -185,7 +181,7 @@
                 <details>
                     <summary>I. Definiciones: ¿Qué es y qué NO es el continuismo moderado?</summary>
                     <div class="accordion-content">
-                        <p>Entendemos el continuismo moderado como la convicción de que la revelación canónica está concluida, el oficio apostólico cesó, pero el Nuevo Testamento no contiene enseñanza clara de que los <em>charismata</em> cesarían antes de la parusía.</p>
+                        <p>Entendemos el continuismo moderado como la convicción de que la revelación canónica está concluida, el oficio apostólico cesó, pero el Nuevo Testamento no contiene enseñanza clara de que los <em>charismata</em> (dones espirituales) cesarían antes de la parusía (segunda venida de Cristo).</p>
                         <p><strong>No es pentecostalismo:</strong> No enseña un bautismo en el Espíritu posterior a la conversión ni hace de las lenguas la evidencia necesaria de la plenitud del Espíritu (1 Co 12:13; Ro 8:9).</p>
                         <p><strong>No es la Nueva Reforma Apostólica:</strong> Niega que existan hoy apóstoles o profetas con autoridad de gobierno sobre la iglesia o con palabra vinculante.</p>
                         <p><strong>No es misticismo:</strong> No guía la vida cristiana por impresiones subjetivas, sino por la Palabra entendida, aplicada con sabiduría y con el consejo de la iglesia.</p>
@@ -264,6 +260,14 @@
                 <div class="download-meta">CSTRC · DCMR · v2.0 · Edición definitiva · 2026-12-15 · 15:50 (UTC-5)</div>
             </div>
         </section>
+
+        <section id="contacto">
+            <h2 class="section-title">Contacto y suscripción</h2>
+            <p class="section-intro">Escríbanos para recibir los estudios de la CSTRC, para usar sus materiales en su iglesia, o para dejar una consulta. Respondemos con la caridad que debemos a los hermanos.</p>
+            <div style="text-align:center;">
+                <a href="https://forms.gle/PEGUE_AQUI_SU_ENLACE" target="_blank" rel="noopener" class="btn-download" style="background-color:#1a365d;">✉️ Escríbanos aquí</a>
+            </div>
+        </section>
     </main>
 
     <footer>
@@ -279,7 +283,7 @@
             <button class="modal-close" id="modalCerrar" aria-label="Cerrar">&times;</button>
             <div class="m-eyebrow">Comunidad Sapiencial de Teología Reformada Calvinista</div>
             <h3 id="modalTitulo">¿Desea recibir cada estudio en su correo?</h3>
-            <p>Suscríbase para recibir los comentarios, guías y reflexiones de la CSTRC cuando se publiquen. <strong>Sin spam, sin ventas: solo la Palabra</strong>, examinada y ofrecida con caridad.</p>
+            <p>Suscríbase para recibir los comentarios, guías y reflexiones de la CSTRC cuando se publiquen. <strong>Sin spam (correo basura), sin ventas: solo la Palabra</strong>, examinada y ofrecida con caridad.</p>
             <form class="modal-form" id="formSuscripcion">
                 <input type="email" id="correoSuscriptor" placeholder="Su correo electrónico" required aria-label="Correo electrónico">
                 <button type="submit">Suscribirme</button>
@@ -294,7 +298,7 @@
         var btnCerrar = document.getElementById('modalCerrar');
         var btnSeguir = document.getElementById('modalSeguir');
         var form = document.getElementById('formSuscripcion');
-        var CORREO_CSTRC = 'contacto@cstrc.org'; // ⚠️ CAMBIE ESTE CORREO POR EL SUYO REAL
+        var FORM_URL = 'https://forms.gle/PEGUE_AQUI_SU_ENLACE';
         var CLAVE = 'cstrc_modal_visto';
         function mostrar() { modal.classList.add('visible'); }
         function ocultar() { modal.classList.remove('visible'); }
@@ -309,10 +313,7 @@
             e.preventDefault();
             var correo = document.getElementById('correoSuscriptor').value.trim();
             if (!correo) return;
-            var asunto = 'Suscripción a los estudios CSTRC';
-            var cuerpo = 'Correo del suscriptor: ' + correo + '%0D%0A%0D%0AQuiere recibir las publicaciones de la CSTRC.';
-            var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLS_PEGUE_AQUI_SU_ENLACE/viewform';
-window.open(FORM_URL, '_blank');
+            window.open(FORM_URL, '_blank');
             if (typeof gtag === 'function') {
                 gtag('event', 'suscripcion_modal', { 'event_category': 'comunidad', 'event_label': 'correo_recibido' });
             }
