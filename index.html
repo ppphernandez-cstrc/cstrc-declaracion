@@ -7,33 +7,8 @@
     <meta name="author" content="Lic. Pedro Pablo Hernández Fonseca">
     <meta name="keywords" content="continuismo moderado, reformado, dones espirituales, Confesión Belga, Catecismo de Heidelberg, Efesios, 1 Corintios 13, CSTRC">
     <title>Declaración sobre el Continuismo Moderado Reformado (v2.0) | CSTRC</title>
-            <title>Declaración sobre el Continuismo Moderado Reformado (v2.0) | CSTRC</title>
-        <!-- Google Analytics 4 - CSTRC -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTKW0HKRC"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-ZTKW0HKRC');
-        </script>
-        <!-- Evento de descarga de documentos (PDF y Word) -->
-        <script>
-          document.addEventListener('DOMContentLoaded', function() {
-            var botones = document.querySelectorAll('a[download]');
-            botones.forEach(function(boton) {
-              boton.addEventListener('click', function() {
-                var nombre = this.getAttribute('href').split('/').pop();
-                gtag('event', 'descarga_documento', {
-                  'event_category': 'documento',
-                  'event_label': nombre,
-                  'value': 1
-                });
-              });
-            });
-          });
-        </script>
-        <style>
-        <!-- Google Analytics 4 - CSTRC -->
+
+    <!-- Google Analytics 4 - CSTRC -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTKW0HKRC"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -57,346 +32,102 @@
         });
       });
     </script>
+
     <style>
         :root {
             --color-primary: #1a365d;
             --color-accent: #9b2c2c;
             --color-gold: #b7791f;
             --color-text: #2d3748;
+            --color-muted: #718096;
             --color-bg: #f7fafc;
             --color-white: #ffffff;
             --color-border: #e2e8f0;
             --font-heading: 'Georgia', 'Times New Roman', serif;
             --font-body: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
-            --spacing-unit: 1.5rem;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: var(--font-body);
-            color: var(--color-text);
-            background-color: var(--color-bg);
-            line-height: 1.7;
-            font-size: 16px;
-        }
-        .container { max-width: 900px; margin: 0 auto; padding: 0 var(--spacing-unit); }
-
-        /* ===== BARRA DE NAVEGACIÓN ===== */
-        nav {
-            background-color: var(--color-white);
-            border-bottom: 1px solid var(--color-border);
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        nav .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        nav .brand {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            color: var(--color-primary);
-            font-size: 1.1rem;
-            text-decoration: none;
-        }
+        body { font-family: var(--font-body); color: var(--color-text); background-color: var(--color-bg); line-height: 1.7; font-size: 16px; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+        nav { background-color: var(--color-white); border-bottom: 1px solid var(--color-border); padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; }
+        nav .brand { font-family: var(--font-heading); font-weight: 700; color: var(--color-primary); font-size: 1.1rem; text-decoration: none; }
         nav .brand span { color: var(--color-accent); }
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 1.5rem;
-        }
-        nav ul a {
-            text-decoration: none;
-            color: var(--color-text);
-            font-size: 0.9rem;
-            transition: color 0.2s;
-        }
+        nav ul { list-style: none; display: flex; gap: 1.5rem; }
+        nav ul a { text-decoration: none; color: var(--color-text); font-size: 0.9rem; transition: color 0.2s; }
         nav ul a:hover { color: var(--color-accent); }
-
-        /* ===== HERO ===== */
-        header {
-            background-color: var(--color-primary);
-            color: var(--color-white);
-            padding: 4rem 0;
-            text-align: center;
-            border-bottom: 4px solid var(--color-accent);
-        }
-        .badge {
-            display: inline-block;
-            background-color: var(--color-accent);
-            color: var(--color-white);
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            margin-bottom: 1rem;
-            font-weight: 600;
-        }
-        .institution {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            opacity: 0.8;
-            margin-bottom: 1rem;
-        }
-        header h1 {
-            font-family: var(--font-heading);
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            line-height: 1.2;
-        }
-        header h2 {
-            font-family: var(--font-body);
-            font-size: 1.2rem;
-            font-weight: 400;
-            opacity: 0.9;
-            max-width: 700px;
-            margin: 0 auto 2rem auto;
-        }
-        .meta {
-            font-size: 0.9rem;
-            opacity: 0.7;
-            margin-bottom: 2rem;
-        }
-        .hero-quotes {
-            background-color: rgba(255, 255, 255, 0.1);
-            padding: 1.5rem;
-            border-radius: 8px;
-            max-width: 700px;
-            margin: 0 auto;
-            text-align: left;
-            border-left: 3px solid var(--color-gold);
-        }
-        .hero-quotes blockquote {
-            font-family: var(--font-heading);
-            font-style: italic;
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-        }
+        header { background-color: var(--color-primary); color: var(--color-white); padding: 4rem 0; text-align: center; border-bottom: 4px solid var(--color-accent); }
+        .badge { display: inline-block; background-color: var(--color-accent); color: var(--color-white); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; padding: 0.3rem 0.8rem; border-radius: 20px; margin-bottom: 1rem; font-weight: 600; }
+        .institution { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8; margin-bottom: 1rem; }
+        header h1 { font-family: var(--font-heading); font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2; }
+        header h2 { font-family: var(--font-body); font-size: 1.2rem; font-weight: 400; opacity: 0.9; max-width: 700px; margin: 0 auto 2rem auto; }
+        .meta { font-size: 0.9rem; opacity: 0.7; margin-bottom: 2rem; }
+        .hero-quotes { background-color: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 8px; max-width: 700px; margin: 0 auto; text-align: left; border-left: 3px solid var(--color-gold); }
+        .hero-quotes blockquote { font-family: var(--font-heading); font-style: italic; font-size: 1.1rem; margin-bottom: 1rem; }
         .hero-quotes blockquote:last-child { margin-bottom: 0; }
-        .hero-quotes cite {
-            display: block;
-            font-size: 0.85rem;
-            opacity: 0.8;
-            margin-top: 0.25rem;
-            font-style: normal;
-        }
-
-        /* ===== SECCIONES ===== */
-        section {
-            padding: 3rem 0;
-            border-bottom: 1px solid var(--color-border);
-        }
+        .hero-quotes cite { display: block; font-size: 0.85rem; opacity: 0.8; margin-top: 0.25rem; font-style: normal; }
+        section { padding: 3rem 0; border-bottom: 1px solid var(--color-border); }
         section:last-of-type { border-bottom: none; }
-        .section-title {
-            font-family: var(--font-heading);
-            color: var(--color-primary);
-            font-size: 1.8rem;
-            margin-bottom: 1.5rem;
-            text-align: center;
-        }
-        .section-intro {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 2.5rem auto;
-            color: #4a5568;
-        }
-
-        /* ===== TARJETAS 10 PUNTOS ===== */
-        .points-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-        .point-card {
-            background: var(--color-white);
-            padding: 1.5rem;
-            border-radius: 6px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            border-top: 3px solid var(--color-accent);
-            transition: transform 0.2s ease;
-        }
-        .point-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-        .point-card h3 {
-            font-family: var(--font-heading);
-            color: var(--color-primary);
-            font-size: 1.1rem;
-            margin-bottom: 0.75rem;
-        }
+        .section-title { font-family: var(--font-heading); color: var(--color-primary); font-size: 1.8rem; margin-bottom: 1.5rem; text-align: center; }
+        .section-intro { text-align: center; max-width: 700px; margin: 0 auto 2.5rem auto; color: #4a5568; }
+        .points-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .point-card { background: var(--color-white); padding: 1.5rem; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-top: 3px solid var(--color-accent); transition: transform 0.2s ease; }
+        .point-card:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .point-card h3 { font-family: var(--font-heading); color: var(--color-primary); font-size: 1.1rem; margin-bottom: 0.75rem; }
         .point-card p { font-size: 0.95rem; color: #4a5568; }
-
-        /* ===== ACORDEÓN ===== */
-        .accordion {
-            background: var(--color-white);
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-            overflow: hidden;
-        }
+        .accordion { background: var(--color-white); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); overflow: hidden; }
         details { border-bottom: 1px solid var(--color-border); }
         details:last-child { border-bottom: none; }
-        summary {
-            padding: 1.25rem 1.5rem;
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            color: var(--color-primary);
-            cursor: pointer;
-            list-style: none;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            transition: background-color 0.2s ease;
-        }
+        summary { padding: 1.25rem 1.5rem; font-family: var(--font-heading); font-size: 1.15rem; color: var(--color-primary); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; transition: background-color 0.2s ease; }
         summary::-webkit-details-marker { display: none; }
         summary:hover { background-color: #f8fafc; }
-        summary::after {
-            content: '+';
-            font-size: 1.5rem;
-            color: var(--color-accent);
-            font-weight: 300;
-        }
+        summary::after { content: '+'; font-size: 1.5rem; color: var(--color-accent); font-weight: 300; }
         details[open] summary::after { content: '−'; }
-        details[open] summary {
-            background-color: #edf2f7;
-            font-weight: 600;
-        }
-        .accordion-content {
-            padding: 1.5rem;
-            background-color: var(--color-white);
-            color: var(--color-text);
-            line-height: 1.8;
-        }
+        details[open] summary { background-color: #edf2f7; font-weight: 600; }
+        .accordion-content { padding: 1.5rem; background-color: var(--color-white); color: var(--color-text); line-height: 1.8; }
         .accordion-content p { margin-bottom: 1rem; }
         .accordion-content ul { margin-left: 1.5rem; margin-bottom: 1rem; }
         .accordion-content li { margin-bottom: 0.5rem; }
-        .greek-text {
-            font-family: 'Times New Roman', serif;
-            font-style: italic;
-            color: var(--color-accent);
-            background-color: #fff5f5;
-            padding: 0.2rem 0.4rem;
-            border-radius: 4px;
-            font-size: 0.95em;
-        }
-
-        /* ===== REGISTRO DE ACTUALIZACIÓN ===== */
-        .changelog {
-            background: var(--color-white);
-            border-radius: 8px;
-            padding: 2rem;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .changelog table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.9rem;
-        }
-        .changelog th {
-            background-color: var(--color-primary);
-            color: var(--color-white);
-            text-align: left;
-            padding: 0.75rem;
-        }
-        .changelog td {
-            padding: 0.75rem;
-            border-bottom: 1px solid var(--color-border);
-            vertical-align: top;
-        }
+        .greek-text { font-family: 'Times New Roman', serif; font-style: italic; color: var(--color-accent); background-color: #fff5f5; padding: 0.2rem 0.4rem; border-radius: 4px; font-size: 0.95em; }
+        .changelog { background: var(--color-white); border-radius: 8px; padding: 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .changelog table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        .changelog th { background-color: var(--color-primary); color: var(--color-white); text-align: left; padding: 0.75rem; }
+        .changelog td { padding: 0.75rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
         .changelog tr:last-child td { border-bottom: none; }
-        .changelog .version {
-            font-family: var(--font-heading);
-            color: var(--color-accent);
-            font-weight: 700;
-        }
-        .changelog-note {
-            font-size: 0.85rem;
-            color: #718096;
-            font-style: italic;
-            margin-top: 1rem;
-            text-align: center;
-        }
-
-        /* ===== DESCARGA ===== */
-        .download-section {
-            background-color: var(--color-primary);
-            color: var(--color-white);
-            text-align: center;
-            padding: 3rem 1.5rem;
-            border-radius: 8px;
-            margin: 2rem auto;
-            max-width: 900px;
-        }
-        .download-section h3 {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-        .download-section p {
-            max-width: 600px;
-            margin: 0 auto 1.5rem auto;
-            opacity: 0.9;
-        }
-        .btn-download {
-            display: inline-block;
-            background-color: var(--color-accent);
-            color: var(--color-white);
-            padding: 0.9rem 2rem;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            transition: background-color 0.3s ease, transform 0.2s ease;
-        }
-        .btn-download:hover {
-            background-color: #742a2a;
-            transform: translateY(-2px);
-        }
-        .download-meta {
-            font-size: 0.8rem;
-            opacity: 0.7;
-            margin-top: 1rem;
-        }
-
-        /* ===== FOOTER ===== */
-        footer {
-            background-color: #1a202c;
-            color: #a0aec0;
-            text-align: center;
-            padding: 3rem 1.5rem;
-            font-size: 0.9rem;
-        }
-        footer .footer-brand {
-            font-family: var(--font-heading);
-            color: var(--color-white);
-            font-size: 1.1rem;
-            margin-bottom: 0.5rem;
-        }
-        footer .soli-deo-gloria {
-            font-style: italic;
-            color: var(--color-gold);
-            margin-top: 1.5rem;
-            font-size: 1rem;
-            letter-spacing: 1px;
-        }
-
-        @media (max-width: 768px) {
-            header h1 { font-size: 1.8rem; }
-            header h2 { font-size: 1rem; }
-            .points-grid { grid-template-columns: 1fr; }
-            summary { font-size: 1.05rem; padding: 1rem; }
-            nav ul { display: none; }
-        }
-        </style>
+        .changelog .version { font-family: var(--font-heading); color: var(--color-accent); font-weight: 700; }
+        .changelog-note { font-size: 0.85rem; color: #718096; font-style: italic; margin-top: 1rem; text-align: center; }
+        .download-section { background-color: var(--color-primary); color: var(--color-white); text-align: center; padding: 3rem 1.5rem; border-radius: 8px; margin: 2rem auto; max-width: 900px; }
+        .download-section h3 { font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1rem; }
+        .download-section p { max-width: 600px; margin: 0 auto 1.5rem auto; opacity: 0.9; }
+        .btn-download { display: inline-block; background-color: var(--color-accent); color: var(--color-white); padding: 0.9rem 2rem; text-decoration: none; border-radius: 6px; font-weight: 600; letter-spacing: 0.5px; transition: background-color 0.3s ease, transform 0.2s ease; }
+        .btn-download:hover { background-color: #742a2a; transform: translateY(-2px); }
+        .download-meta { font-size: 0.8rem; opacity: 0.7; margin-top: 1rem; }
+        footer { background-color: #1a202c; color: #a0aec0; text-align: center; padding: 3rem 1.5rem; font-size: 0.9rem; }
+        footer .footer-brand { font-family: var(--font-heading); color: var(--color-white); font-size: 1.1rem; margin-bottom: 0.5rem; }
+        footer .soli-deo-gloria { font-style: italic; color: var(--color-gold); margin-top: 1.5rem; font-size: 1rem; letter-spacing: 1px; }
+        /* ===== MODAL DE SUSCRIPCIÓN ===== */
+        .modal-overlay { position: fixed; inset: 0; background: rgba(20,28,40,.72); display: none; align-items: center; justify-content: center; z-index: 999; padding: 1.5rem; opacity: 0; transition: opacity .3s ease; }
+        .modal-overlay.visible { display: flex; opacity: 1; }
+        .modal-box { background: var(--color-white); max-width: 480px; width: 100%; border-radius: 12px; padding: 2.25rem 2rem 1.75rem; position: relative; box-shadow: 0 20px 50px rgba(0,0,0,.35); text-align: center; border-top: 5px solid var(--color-gold); transform: translateY(12px); transition: transform .3s ease; }
+        .modal-overlay.visible .modal-box { transform: translateY(0); }
+        .modal-close { position: absolute; top: .6rem; right: .9rem; background: none; border: none; font-size: 1.5rem; color: var(--color-muted); cursor: pointer; line-height: 1; }
+        .modal-close:hover { color: var(--color-accent); }
+        .modal-box .m-eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: 2px; color: var(--color-accent); font-weight: 700; margin-bottom: .5rem; }
+        .modal-box h3 { font-family: var(--font-heading); color: var(--color-primary); font-size: 1.4rem; margin-bottom: .6rem; line-height: 1.25; }
+        .modal-box p { font-size: .92rem; color: var(--color-text); margin-bottom: 1.25rem; }
+        .modal-form { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
+        .modal-form input { flex: 1 1 220px; padding: .7rem .9rem; border: 1px solid var(--color-border); border-radius: 6px; font-size: .92rem; font-family: var(--font-body); }
+        .modal-form input:focus { outline: 2px solid var(--color-gold); border-color: var(--color-gold); }
+        .modal-form button { background: var(--color-accent); color: var(--color-white); border: none; padding: .7rem 1.3rem; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: .92rem; }
+        .modal-form button:hover { background: #742a2a; }
+        .modal-escape { display: inline-block; margin-top: 1rem; font-size: .85rem; color: var(--color-muted); text-decoration: underline; cursor: pointer; background: none; border: none; }
+        .modal-escape:hover { color: var(--color-primary); }
+        .modal-note { font-size: .72rem; color: var(--color-muted); margin-top: 1rem; }
+        @media (max-width: 768px) { header h1 { font-size: 1.8rem; } header h2 { font-size: 1rem; } .points-grid { grid-template-columns: 1fr; } summary { font-size: 1.05rem; padding: 1rem; } nav ul { display: none; } }
+    </style>
 </head>
 <body>
 
-    <!-- NAVEGACIÓN -->
     <nav>
         <div class="container">
             <a href="#" class="brand">CSTRC <span>·</span> Editorial</a>
@@ -409,7 +140,6 @@
         </div>
     </nav>
 
-    <!-- HERO -->
     <header>
         <div class="container">
             <div class="badge">Edición Definitiva · v2.0</div>
@@ -417,7 +147,6 @@
             <h1>Declaración sobre el Continuismo Moderado Reformado</h1>
             <h2>Fundamentación bíblica, exegética, confesional e histórica de una postura «abierta pero cautelosa» ante los dones del Espíritu</h2>
             <div class="meta">Lic. Pedro Pablo Hernández Fonseca, Fundador · Pozuzo, Oxapampa, Perú · Diciembre 2026</div>
-            
             <div class="hero-quotes">
                 <blockquote>
                     «No apaguen el Espíritu; no menosprecien las profecías; antes bien, examínenlo todo; retengan lo bueno.»
@@ -432,72 +161,36 @@
     </header>
 
     <main class="container">
-
-        <!-- RESUMEN -->
         <section id="resumen">
             <h2 class="section-title">La Postura en Diez Puntos</h2>
             <p class="section-intro">Para el lector que busca una visión de conjunto antes de entrar en la argumentación exegética y confesional.</p>
             <div class="points-grid">
-                <div class="point-card">
-                    <h3>1. La Escritura basta y está cerrada</h3>
-                    <p>Dios habló de manera final en Cristo; nada se añade a la Escritura ni se le iguala (Art. 1; CB 7).</p>
-                </div>
-                <div class="point-card">
-                    <h3>2. Los apóstoles no continúan</h3>
-                    <p>El fundamento apostólico y profético se puso una sola vez; no hay apóstoles con autoridad normativa hoy (Art. 4).</p>
-                </div>
-                <div class="point-card">
-                    <h3>3. El NT no enseña el cese de los dones</h3>
-                    <p>«Lo perfecto» de 1 Corintios 13:10 es la consumación (parusía), no el cierre del canon (Art. 5; 3.4).</p>
-                </div>
-                <div class="point-card">
-                    <h3>4. Por eso, estamos abiertos</h3>
-                    <p>Cristo puede seguir dando a su iglesia, según su voluntad soberana, dones de profecía, lenguas y sanidades (Art. 2).</p>
-                </div>
-                <div class="point-card">
-                    <h3>5. Pero somos cautelosos</h3>
-                    <p>No buscamos los dones como señal de espiritualidad, ni los ponemos en el centro del culto (1.4).</p>
-                </div>
-                <div class="point-card">
-                    <h3>6. La profecía hoy no es infalible</h3>
-                    <p>Es una comunicación humana y falible de algo que el Señor trae a la mente; se examina y no obliga la conciencia (Art. 6).</p>
-                </div>
-                <div class="point-card">
-                    <h3>7. Todo creyente tiene el Espíritu</h3>
-                    <p>No hay «segunda bendición», y las lenguas no son evidencia necesaria de madurez espiritual (Arts. 3 y 7).</p>
-                </div>
-                <div class="point-card">
-                    <h3>8. Dios sana, pero no lo prometemos</h3>
-                    <p>Oramos por los enfermos con fe, usamos la medicina como medio de la providencia y nunca culpamos al enfermo (Art. 8).</p>
-                </div>
-                <div class="point-card">
-                    <h3>9. Todo se prueba bajo los ancianos</h3>
-                    <p>El culto se centra en la predicación; los dones se ejercen con orden y bajo el gobierno de la iglesia (Arts. 9 y 10).</p>
-                </div>
-                <div class="point-card">
-                    <h3>10. Amamos a los hermanos cesacionistas</h3>
-                    <p>Su postura es ortodoxa; esta materia no rompe la comunión de los santos en la fe reformada (Art. 11).</p>
-                </div>
+                <div class="point-card"><h3>1. La Escritura basta y está cerrada</h3><p>Dios habló de manera final en Cristo; nada se añade a la Escritura ni se le iguala (Art. 1; CB 7).</p></div>
+                <div class="point-card"><h3>2. Los apóstoles no continúan</h3><p>El fundamento apostólico y profético se puso una sola vez; no hay apóstoles con autoridad normativa hoy (Art. 4).</p></div>
+                <div class="point-card"><h3>3. El NT no enseña el cese de los dones</h3><p>«Lo perfecto» de 1 Corintios 13:10 es la consumación (parusía), no el cierre del canon (Art. 5; 3.4).</p></div>
+                <div class="point-card"><h3>4. Por eso, estamos abiertos</h3><p>Cristo puede seguir dando a su iglesia, según su voluntad soberana, dones de profecía, lenguas y sanidades (Art. 2).</p></div>
+                <div class="point-card"><h3>5. Pero somos cautelosos</h3><p>No buscamos los dones como señal de espiritualidad, ni los ponemos en el centro del culto (1.4).</p></div>
+                <div class="point-card"><h3>6. La profecía hoy no es infalible</h3><p>Es una comunicación humana y falible de algo que el Señor trae a la mente; se examina y no obliga la conciencia (Art. 6).</p></div>
+                <div class="point-card"><h3>7. Todo creyente tiene el Espíritu</h3><p>No hay «segunda bendición», y las lenguas no son evidencia necesaria de madurez espiritual (Arts. 3 y 7).</p></div>
+                <div class="point-card"><h3>8. Dios sana, pero no lo prometemos</h3><p>Oramos por los enfermos con fe, usamos la medicina como medio de la providencia y nunca culpamos al enfermo (Art. 8).</p></div>
+                <div class="point-card"><h3>9. Todo se prueba bajo los ancianos</h3><p>El culto se centra en la predicación; los dones se ejercen con orden y bajo el gobierno de la iglesia (Arts. 9 y 10).</p></div>
+                <div class="point-card"><h3>10. Amamos a los hermanos cesacionistas</h3><p>Su postura es ortodoxa; esta materia no rompe la comunión de los santos en la fe reformada (Art. 11).</p></div>
             </div>
         </section>
 
-        <!-- EXPLORACIÓN DOCTRINAL -->
         <section id="doctrina">
             <h2 class="section-title">Exploración Doctrinal y Pastoral</h2>
             <p class="section-intro">Haga clic en cada sección para desplegar el fundamento teológico, exegético y confesional.</p>
-
             <div class="accordion">
                 <details>
                     <summary>I. Definiciones: ¿Qué es y qué NO es el continuismo moderado?</summary>
                     <div class="accordion-content">
-                        <p>Entendemos el continuismo moderado como la convicción de que la revelación canónica está concluida, el oficio apostólico cesó, pero el Nuevo Testamento no contiene enseñanza clara de que los <em>charismata</em> (dones de gracia) cesarían antes de la parusía.</p>
+                        <p>Entendemos el continuismo moderado como la convicción de que la revelación canónica está concluida, el oficio apostólico cesó, pero el Nuevo Testamento no contiene enseñanza clara de que los <em>charismata</em> cesarían antes de la parusía.</p>
                         <p><strong>No es pentecostalismo:</strong> No enseña un bautismo en el Espíritu posterior a la conversión ni hace de las lenguas la evidencia necesaria de la plenitud del Espíritu (1 Co 12:13; Ro 8:9).</p>
                         <p><strong>No es la Nueva Reforma Apostólica:</strong> Niega que existan hoy apóstoles o profetas con autoridad de gobierno sobre la iglesia o con palabra vinculante.</p>
-                        <p><strong>No es la Tercera Ola:</strong> No promueve la búsqueda activa de dones como señal de madurez espiritual. Los dones se reciben cuando el Espíritu los distribuye soberanamente (1 Co 12:11).</p>
                         <p><strong>No es misticismo:</strong> No guía la vida cristiana por impresiones subjetivas, sino por la Palabra entendida, aplicada con sabiduría y con el consejo de la iglesia.</p>
                     </div>
                 </details>
-
                 <details>
                     <summary>II. Artículos de Afirmación y Negación (Selección)</summary>
                     <div class="accordion-content">
@@ -509,7 +202,6 @@
                         </ul>
                     </div>
                 </details>
-
                 <details>
                     <summary>III. Fundamentación Exegética Clave</summary>
                     <div class="accordion-content">
@@ -518,7 +210,6 @@
                         <p><strong>Efesios 2:20:</strong> Concedemos que el oficio fundacional de apóstoles y profetas cesó. Sin embargo, no toda profecía del NT era fundacional (1 Co 11:5; 14:31; Hch 21:9). La función fundacional cesó, pero no necesariamente toda forma de habla inspirada por el Espíritu en la edificación posterior.</p>
                     </div>
                 </details>
-
                 <details>
                     <summary>IV. Diálogo Confesional: Las Tres Formas de Unidad</summary>
                     <div class="accordion-content">
@@ -527,7 +218,6 @@
                         <p><strong>Precedentes Eclesiásticos:</strong> La Iglesia Cristiana Reformada (CRC), que confiesa las mismas Tres Formas de Unidad, adoptó en 1973 y 2009 una posición sustancialmente igual. El precedente australiano (RCA, 1991) se confirma por dos fuentes independientes: <em>The Standard Bearer</em> (1994) y <em>Clarion</em> (1996).</p>
                     </div>
                 </details>
-
                 <details>
                     <summary>VII. Directrices Pastorales para la Iglesia Local</summary>
                     <div class="accordion-content">
@@ -542,51 +232,19 @@
             </div>
         </section>
 
-        <!-- TRAZABILIDAD -->
         <section id="trazabilidad">
             <h2 class="section-title">Trazabilidad del Documento</h2>
-            <p class="section-intro">Conforme al Sistema de Información e Investigación Teológica (SIIT-CSTRC), este documento conserva su registro de actualización completo. La versión definitiva es resultado de dieciséis iteraciones de cotejo exegético, confesional e histórico.</p>
-
+            <p class="section-intro">Conforme al Sistema de Información e Investigación Teológica (SIIT-CSTRC), este documento conserva su registro de actualización. La versión definitiva es resultado de dieciséis iteraciones de cotejo exegético, confesional e histórico.</p>
             <div class="changelog">
                 <table>
-                    <thead>
-                        <tr>
-                            <th>Versión</th>
-                            <th>Fecha</th>
-                            <th>Hito editorial</th>
-                        </tr>
-                    </thead>
+                    <thead><tr><th>Versión</th><th>Fecha</th><th>Hito editorial</th></tr></thead>
                     <tbody>
-                        <tr>
-                            <td class="version">v1.0</td>
-                            <td>2026-12-12</td>
-                            <td>Redacción inicial: ocho partes, doce artículos, exégesis, diálogo confesional, testimonio histórico, interacción con el cesacionismo y directrices pastorales.</td>
-                        </tr>
-                        <tr>
-                            <td class="version">v1.1–v1.5</td>
-                            <td>2026-12-12</td>
-                            <td>Distinción cualitativa entre profecía canónica y congregacional; reestructuración de la Parte IV con la Confesión Belga como norma principal; verificación de fuentes primarias (Gillespie, Rutherford, Calvino).</td>
-                        </tr>
-                        <tr>
-                            <td class="version">v1.6–v1.9</td>
-                            <td>2026-12-13</td>
-                            <td>Nueva sección «La postura en diez puntos»; secciones exegéticas 3.12 y 3.13; precedentes eclesiásticos (CRC 1973/2009, RPCES 1975); cotejo con Gaffin (Ordained Servant 1998).</td>
-                        </tr>
-                        <tr>
-                            <td class="version">v1.10–v1.13</td>
-                            <td>2026-12-13/14</td>
-                            <td>Cotejo con la Carta Pastoral de la IPB (1995/1996), Carson (Showing the Spirit) y R. F. White (JETS 1992); Storms (2014).</td>
-                        </tr>
-                        <tr>
-                            <td class="version">v1.14–v1.16</td>
-                            <td>2026-12-14</td>
-                            <td>Cotejo con Saucy (Four Views 1996); Lloyd-Jones documentado con Sidwell (JBTW 2025); precedente australiano confirmado por dos fuentes independientes.</td>
-                        </tr>
-                        <tr>
-                            <td class="version">v2.0</td>
-                            <td>2026-12-15</td>
-                            <td><strong>Edición definitiva.</strong> Cotejo final de todas las referencias con sus fuentes. Ajuste de la nota sobre uso de IA y verificación. Consolidación de la bibliografía.</td>
-                        </tr>
+                        <tr><td class="version">v1.0</td><td>2026-12-12</td><td>Redacción inicial: ocho partes, doce artículos, exégesis, diálogo confesional, testimonio histórico, interacción con el cesacionismo y directrices pastorales.</td></tr>
+                        <tr><td class="version">v1.1–v1.5</td><td>2026-12-12</td><td>Distinción cualitativa entre profecía canónica y congregacional; reestructuración de la Parte IV con la Confesión Belga como norma principal; verificación de fuentes primarias (Gillespie, Rutherford, Calvino).</td></tr>
+                        <tr><td class="version">v1.6–v1.9</td><td>2026-12-13</td><td>Nueva sección «La postura en diez puntos»; secciones exegéticas 3.12 y 3.13; precedentes eclesiásticos (CRC 1973/2009, RPCES 1975); cotejo con Gaffin (Ordained Servant 1998).</td></tr>
+                        <tr><td class="version">v1.10–v1.13</td><td>2026-12-13/14</td><td>Cotejo con la Carta Pastoral de la IPB (1995/1996), Carson (Showing the Spirit) y R. F. White (JETS 1992); Storms (2014).</td></tr>
+                        <tr><td class="version">v1.14–v1.16</td><td>2026-12-14</td><td>Cotejo con Saucy (Four Views 1996); Lloyd-Jones documentado con Sidwell (JBTW 2025); precedente australiano confirmado por dos fuentes independientes.</td></tr>
+                        <tr><td class="version">v2.0</td><td>2026-12-15</td><td><strong>Edición definitiva.</strong> Cotejo final de todas las referencias con sus fuentes. Ajuste de la nota sobre uso de IA y verificación. Consolidación de la bibliografía.</td></tr>
                     </tbody>
                 </table>
                 <p class="changelog-note">
@@ -595,34 +253,72 @@
             </div>
         </section>
 
-        <!-- DESCARGA -->
-                <section id="descarga">
+        <section id="descarga">
             <div class="download-section">
                 <h3>Descargue la Edición Definitiva</h3>
                 <p>Ponemos a su disposición el documento completo (v2.0), con las ocho partes, los doce artículos de afirmación y negación, el aparato exegético en griego (NA28), el diálogo confesional con las Tres Formas de Unidad, el testimonio histórico, la interacción con el cesacionismo y las directrices pastorales, listo para su uso en el consistorio, la enseñanza o la investigación académica.</p>
                 <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
-                    <a href="Declaracion_CSTRC_v2.0.pdf" class="btn-download" download>
-                        📥 Descargar PDF (lectura)
-                    </a>
-                    <a href="Declaracion_CSTRC_v2.0.docx" class="btn-download" download style="background-color:transparent; border:2px solid #ffffff;">
-    📝 Descargar Word (edición)
-                    </a>
+                    <a href="Declaracion_CSTRC_v2.0.pdf" class="btn-download" download>📥 Descargar PDF (lectura)</a>
+                    <a href="Declaracion_Continuismo_Moderado_CSTRC_Edicion_Definitiva.docx" class="btn-download" download style="background-color:transparent; border:2px solid #ffffff;">📝 Descargar Word (edición)</a>
                 </div>
-                <div class="download-meta">
-                    CSTRC · DCMR · v2.0 · Edición definitiva · 2026-12-15 · 15:50 (UTC-5)
-                </div>
+                <div class="download-meta">CSTRC · DCMR · v2.0 · Edición definitiva · 2026-12-15 · 15:50 (UTC-5)</div>
             </div>
         </section>
-
     </main>
 
-    <!-- FOOTER -->
     <footer>
         <div class="footer-brand">Comunidad Sapiencial de Teología Reformada Calvinista (CSTRC)</div>
         <p>Editorial CSTRC · Pozuzo, Oxapampa, Perú · 2026</p>
         <p>Versión del documento: v2.0 · Edición definitiva · 2026-12-15</p>
         <div class="soli-deo-gloria">Soli Deo Gloria</div>
     </footer>
+
+    <!-- MODAL DE SUSCRIPCIÓN -->
+    <div class="modal-overlay" id="modalSuscripcion" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+        <div class="modal-box">
+            <button class="modal-close" id="modalCerrar" aria-label="Cerrar">&times;</button>
+            <div class="m-eyebrow">Comunidad Sapiencial de Teología Reformada Calvinista</div>
+            <h3 id="modalTitulo">¿Desea recibir cada estudio en su correo?</h3>
+            <p>Suscríbase para recibir los comentarios, guías y reflexiones de la CSTRC cuando se publiquen. <strong>Sin spam, sin ventas: solo la Palabra</strong>, examinada y ofrecida con caridad.</p>
+            <form class="modal-form" id="formSuscripcion">
+                <input type="email" id="correoSuscriptor" placeholder="Su correo electrónico" required aria-label="Correo electrónico">
+                <button type="submit">Suscribirme</button>
+            </form>
+            <button class="modal-escape" id="modalSeguir">Seguir leyendo</button>
+            <div class="modal-note">Al suscribirse acepta recibir comunicaciones de la CSTRC. Puede darse de baja cuando quiera.</div>
+        </div>
+    </div>
+    <script>
+    (function () {
+        var modal = document.getElementById('modalSuscripcion');
+        var btnCerrar = document.getElementById('modalCerrar');
+        var btnSeguir = document.getElementById('modalSeguir');
+        var form = document.getElementById('formSuscripcion');
+        var CORREO_CSTRC = 'contacto@cstrc.org'; // ⚠️ CAMBIE ESTE CORREO POR EL SUYO REAL
+        var CLAVE = 'cstrc_modal_visto';
+        function mostrar() { modal.classList.add('visible'); }
+        function ocultar() { modal.classList.remove('visible'); }
+        setTimeout(function () {
+            if (!sessionStorage.getItem(CLAVE)) { mostrar(); sessionStorage.setItem(CLAVE, '1'); }
+        }, 8000);
+        btnCerrar.addEventListener('click', ocultar);
+        btnSeguir.addEventListener('click', ocultar);
+        modal.addEventListener('click', function (e) { if (e.target === modal) ocultar(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ocultar(); });
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var correo = document.getElementById('correoSuscriptor').value.trim();
+            if (!correo) return;
+            var asunto = 'Suscripción a los estudios CSTRC';
+            var cuerpo = 'Correo del suscriptor: ' + correo + '%0D%0A%0D%0AQuiere recibir las publicaciones de la CSTRC.';
+            window.location.href = 'mailto:' + CORREO_CSTRC + '?subject=' + encodeURIComponent(asunto) + '&body=' + cuerpo;
+            if (typeof gtag === 'function') {
+                gtag('event', 'suscripcion_modal', { 'event_category': 'comunidad', 'event_label': 'correo_recibido' });
+            }
+            ocultar();
+        });
+    })();
+    </script>
 
 </body>
 </html>
