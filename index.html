@@ -313,7 +313,7 @@
             e.preventDefault();
             var correo = document.getElementById('correoSuscriptor').value.trim();
             if (!correo) return;
-            window.open(FORM_URL, '_blank');
+               window.location.href = FORM_URL;
             if (typeof gtag === 'function') {
                 gtag('event', 'suscripcion_modal', { 'event_category': 'comunidad', 'event_label': 'correo_recibido' });
             }
