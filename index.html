@@ -100,24 +100,6 @@
         footer { background-color: #1a202c; color: #a0aec0; text-align: center; padding: 3rem 1.5rem; font-size: 0.9rem; }
         footer .footer-brand { font-family: var(--font-heading); color: var(--color-white); font-size: 1.1rem; margin-bottom: 0.5rem; }
         footer .soli-deo-gloria { font-style: italic; color: var(--color-gold); margin-top: 1.5rem; font-size: 1rem; letter-spacing: 1px; }
-        /* ===== MODAL DE SUSCRIPCIÓN ===== */
-        .modal-overlay { position: fixed; inset: 0; background: rgba(20,28,40,.72); display: none; align-items: center; justify-content: center; z-index: 999; padding: 1.5rem; opacity: 0; transition: opacity .3s ease; }
-        .modal-overlay.visible { display: flex; opacity: 1; }
-        .modal-box { background: var(--color-white); max-width: 480px; width: 100%; border-radius: 12px; padding: 2.25rem 2rem 1.75rem; position: relative; box-shadow: 0 20px 50px rgba(0,0,0,.35); text-align: center; border-top: 5px solid var(--color-gold); transform: translateY(12px); transition: transform .3s ease; }
-        .modal-overlay.visible .modal-box { transform: translateY(0); }
-        .modal-close { position: absolute; top: .6rem; right: .9rem; background: none; border: none; font-size: 1.5rem; color: var(--color-muted); cursor: pointer; line-height: 1; }
-        .modal-close:hover { color: var(--color-accent); }
-        .modal-box .m-eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: 2px; color: var(--color-accent); font-weight: 700; margin-bottom: .5rem; }
-        .modal-box h3 { font-family: var(--font-heading); color: var(--color-primary); font-size: 1.4rem; margin-bottom: .6rem; line-height: 1.25; }
-        .modal-box p { font-size: .92rem; color: var(--color-text); margin-bottom: 1.25rem; }
-        .modal-form { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
-        .modal-form input { flex: 1 1 220px; padding: .7rem .9rem; border: 1px solid var(--color-border); border-radius: 6px; font-size: .92rem; font-family: var(--font-body); }
-        .modal-form input:focus { outline: 2px solid var(--color-gold); border-color: var(--color-gold); }
-        .modal-form button { background: var(--color-accent); color: var(--color-white); border: none; padding: .7rem 1.3rem; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: .92rem; }
-        .modal-form button:hover { background: #742a2a; }
-        .modal-escape { display: inline-block; margin-top: 1rem; font-size: .85rem; color: var(--color-muted); text-decoration: underline; cursor: pointer; background: none; border: none; }
-        .modal-escape:hover { color: var(--color-primary); }
-        .modal-note { font-size: .72rem; color: var(--color-muted); margin-top: 1rem; }
         @media (max-width: 768px) { header h1 { font-size: 1.8rem; } header h2 { font-size: 1rem; } .points-grid { grid-template-columns: 1fr; } summary { font-size: 1.05rem; padding: 1rem; } nav ul { display: none; } }
     </style>
 </head>
@@ -131,7 +113,6 @@
                 <li><a href="#doctrina">Doctrina</a></li>
                 <li><a href="#trazabilidad">Trazabilidad</a></li>
                 <li><a href="#descarga">Descarga</a></li>
-                <li><a href="#contacto">Contacto</a></li>
             </ul>
         </div>
     </nav>
@@ -260,14 +241,6 @@
                 <div class="download-meta">CSTRC · DCMR · v2.0 · Edición definitiva · 2026-12-15 · 15:50 (UTC-5)</div>
             </div>
         </section>
-
-        <section id="contacto">
-            <h2 class="section-title">Contacto y suscripción</h2>
-            <p class="section-intro">Escríbanos para recibir los estudios de la CSTRC, para usar sus materiales en su iglesia, o para dejar una consulta. Respondemos con la caridad que debemos a los hermanos.</p>
-            <div style="text-align:center;">
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeujkjplL3rQHl_k1-aOpYbIGrHGMrGKyRee2ld_r2gmR8PYw/viewform" target="_blank" rel="noopener" class="btn-download" style="background-color:#1a365d;">✉️ Escríbanos aquí</a>
-            </div>
-        </section>
     </main>
 
     <footer>
@@ -276,51 +249,6 @@
         <p>Versión del documento: v2.0 · Edición definitiva · 2026-12-15</p>
         <div class="soli-deo-gloria">Soli Deo Gloria</div>
     </footer>
-
-    <!-- MODAL DE SUSCRIPCIÓN -->
-    <div class="modal-overlay" id="modalSuscripcion" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
-        <div class="modal-box">
-            <button class="modal-close" id="modalCerrar" aria-label="Cerrar">&times;</button>
-            <div class="m-eyebrow">Comunidad Sapiencial de Teología Reformada Calvinista</div>
-            <h3 id="modalTitulo">¿Desea recibir cada estudio en su correo?</h3>
-            <p>Suscríbase para recibir los comentarios, guías y reflexiones de la CSTRC cuando se publiquen. <strong>Sin spam (correo basura), sin ventas: solo la Palabra</strong>, examinada y ofrecida con caridad.</p>
-            <form class="modal-form" id="formSuscripcion">
-                <input type="email" id="correoSuscriptor" placeholder="Su correo electrónico" required aria-label="Correo electrónico">
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeujkjplL3rQHl_k1-aOpYbIGrHGMrGKyRee2ld_r2gmR8PYw/viewform" target="_blank" rel="noopener" style="background:var(--color-accent);color:#fff;border:none;padding:.7rem 1.3rem;border-radius:6px;font-weight:600;cursor:pointer;font-size:.92rem;text-decoration:none;">Suscribirme</a>
-            </form>
-            <button class="modal-escape" id="modalSeguir">Seguir leyendo</button>
-            <div class="modal-note">Al suscribirse acepta recibir comunicaciones de la CSTRC. Puede darse de baja cuando quiera.</div>
-        </div>
-    </div>
-    <script>
-    (function () {
-        var modal = document.getElementById('modalSuscripcion');
-        var btnCerrar = document.getElementById('modalCerrar');
-        var btnSeguir = document.getElementById('modalSeguir');
-        var form = document.getElementById('formSuscripcion');
-        var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeujkjplL3rQHl_k1-aOpYbIGrHGMrGKyRee2ld_r2gmR8PYw/viewform';
-        var CLAVE = 'cstrc_modal_visto';
-        function mostrar() { modal.classList.add('visible'); }
-        function ocultar() { modal.classList.remove('visible'); }
-        setTimeout(function () {
-            if (!sessionStorage.getItem(CLAVE)) { mostrar(); sessionStorage.setItem(CLAVE, '1'); }
-        }, 8000);
-        btnCerrar.addEventListener('click', ocultar);
-        btnSeguir.addEventListener('click', ocultar);
-        modal.addEventListener('click', function (e) { if (e.target === modal) ocultar(); });
-        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ocultar(); });
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var correo = document.getElementById('correoSuscriptor').value.trim();
-            if (!correo) return;
-               window.location.href = FORM_URL;
-            if (typeof gtag === 'function') {
-                gtag('event', 'suscripcion_modal', { 'event_category': 'comunidad', 'event_label': 'correo_recibido' });
-            }
-            ocultar();
-        });
-    })();
-    </script>
 
 </body>
 </html>
